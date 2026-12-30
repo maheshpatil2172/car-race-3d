@@ -1,42 +1,32 @@
-# Car Race 3D
+# Car Race 3D (V2.0)
 
-A self-contained, **100% offline 3D car racing game** built with pure WebGL, procedural Canvas 2D textures, and synthesized Web Audio. No external CDNs, assets, or build steps required — open `index.html` directly in any modern browser to play.
+A self-contained, **100% offline 3D car racing game** by **VeloForge Studio** — single `index.html` file (~140 KB), pure WebGL, procedural Canvas 2D textures, GLSL animated clouds/water, and synthesized Web Audio + procedural synthwave music. Zero external CDNs, assets, or build steps required.
 
-## Features
+## Highlights
 
-- **Zero Dependencies / Offline Ready** — Single `index.html` file (~146 KB) with inline shaders, procedural textures, synthesized sound effects, and inline SVG favicon.
-- **3 Selectable 3D Circuits**
-  - **Suncoast** — Golden-hour coastal GP with turquoise ocean, sailboats, cypress trees, and Mediterranean villas.
-  - **Redline Canyon** — High-noon desert mesa with flat-top rock spires, saguaro cacti, and elevation crests.
-  - **Midnight Metro** — Night bayfront loop with illuminated skyscrapers, steel-and-glass control tower, wet-sheen asphalt, and warm-amber / cool-cyan streetlamp pools.
-- **3 Selectable Supercars**
-  - **Veloce GT** — Balanced handling and speed.
-  - **Stratos RS** — Higher top speed.
-  - **Titan VX** — Rapid acceleration and grip.
-- **Gameplay & Feel**
-  - 3- or 5-lap races against **5 AI racers** with subtle rubber-banding.
-  - 5-light start countdown (hold gas on `GO!` for a launch boost).
-  - Drift-to-charge **Nitro** system, glowing track **boost pads**, velocity-aligned skidmarks, and wispy drift smoke.
-  - 4-sector anti-cheat lap timing, live lap delta badge, `WRONG WAY` alert, and offline `localStorage` track records.
-  - 3 camera modes (`CHASE`, `HOOD`, `HIGH`) with dynamic FOV kick and configurable trauma-based camera shake.
-- **Synthesized Web Audio**
-  - Bus-routed engine synthesizer with 6-speed shifts, drift tire screech, nitro jet roar, curb rumble, impact crunch, countdown beeps, and lap chimes behind a master compressor/limiter.
-- **Responsive & Touch Friendly** — Includes automatic touch controls on mobile/touch devices.
+- **5 3D Circuits** — **Suncoast GP** (Coastal, bridge, sailboats, villas), **Redline Canyon** (Desert mesa, tunnel), **Midnight Metro** (Night city, tunnel, bridge, glass control tower, lamp pools), **Alpine Pass** (Snowy mountains, pines, tunnel, bridge), and **Emerald Valley** (Open countryside highway, windmills, bridge, Free Drive traffic).
+- **5 Playable Cars & 3D Garage Showroom** — **Veloce GT**, **Stratos RS**, **Titan VX**, plus unlockable **Kuro Spyder** and **Aether LMP**. Customize paint, racing stripes, wheel rims, spoiler aero (`GT`, `Lip`, `Dual`, `None`), and upgrade Engine/Turbo/Grip using earned Credits. Includes interior dash, seats, steering wheel, headlights, brake lights, turn indicators (`Q`/`E`), and optional car damage.
+- **Dynamic Weather & Day/Night** — `SUNRISE`, `DAY`, `SUNSET`, `NIGHT`, `AUTO` cycle × `CLEAR`, `CLOUDY`, `FOG`, `RAIN`, `STORM` (lightning + thunder), and `SNOW`, with animated clouds, wet-road puddle reflections, and surface-dependent grip.
+- **8 Offline Game Modes** — Quick Race, Free Drive (with AI traffic), Time Trial (personal best Ghost Car), Drift Attack (combo scoring), Elimination, 3-round Championship Cup, Practice, and Storm Sprint. *(Live online multiplayer/rooms/chat require a server and are unavailable offline.)*
+- **6 Camera Modes + Replay** — `CHASE`, `FAR`, `COCKPIT`, `HOOD`, `BUMPER`, `CINEMATIC`, adjustable distance, shake slider, and post-race TV Replay camera.
+- **Career, Progression & Settings** — Editable driver profile, XP/levels, credits, 10 achievements, daily challenges, local benchmark leaderboards, `LOW`/`MEDIUM`/`HIGH`/`ULTRA` graphics presets, Auto/Manual gears (`Z`/`X`), TC/ABS assists, `EN`/`ES`/`HI` localization, customizable touch controls, and Reset Progress.
+- **Offline Audio** — 5-bus Web Audio mixer (Engine, SFX, Weather, Music, Master limiter) with procedural engine/shift/screech/nitro/curb/wind/rain/thunder/crowd cues and synthwave background loop.
 
 ## Play
 
-Download or clone this repository and open `index.html` in Chrome, Edge, Firefox, or Safari. No local server or internet connection is needed.
+Download or clone and open `index.html` in Chrome, Edge, Firefox, or Safari. No internet connection or server is needed.
 
 ## Controls
 
 | Key | Action |
 |---|---|
-| `W` / `↑` | Accelerate |
-| `S` / `↓` | Brake / Reverse |
-| `A` / `D` or `←` / `→` | Steer |
-| `Space` | Drift (charges Nitro) |
+| `W`/`↑`, `S`/`↓` | Accelerate / Brake & Reverse |
+| `A`/`D` or `←`/`→` | Steer |
+| `Space` | Drift / Handbrake (charges Nitro) |
 | `Shift` / `N` | Nitro Boost |
-| `C` | Switch Camera (`CHASE` / `HOOD` / `HIGH`) |
+| `Q` / `E` | Left / Right Turn Indicators |
+| `Z` / `X` | Shift Down / Up (Manual Transmission) |
+| `C` | Cycle Camera (`CHASE`/`FAR`/`COCKPIT`/`HOOD`/`BUMPER`/`CINE`) |
 | `R` | Reset car to track centerline |
-| `P` / `Esc` | Pause menu (Volume & Camera Shake sliders) |
-| `M` | Mute / unmute SFX |
+| `P` / `Esc` | Pause menu |
+| `M` | Mute / Unmute Audio |
